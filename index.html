@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Extreme Sports World</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0a0a0a;
+      color: white;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background: linear-gradient(to right, #ff0000, #ff6600);
+      padding: 20px;
+      text-align: center;
+      font-size: 26px;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    .hero {
+      height: 80vh;
+      background: url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee') center/cover;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    .hero h1 {
+      background: rgba(0,0,0,0.6);
+      padding: 20px;
+      border-radius: 10px;
+      font-size: 40px;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #ff6600;
+    }
+
+    .card {
+      background: #111;
+      padding: 20px;
+      border-radius: 12px;
+      margin: 20px 0;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    iframe {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    button {
+      padding: 10px 20px;
+      background: #ff6600;
+      border: none;
+      font-weight: bold;
+      margin-top: 10px;
+      cursor: pointer;
+    }
+
+    footer {
+      background: black;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+  </style>
+</head>
+
+<body>
+
+<header>
+  ⚡ EXTREME SPORTS WORLD
+</header>
+
+<div class="hero">
+  <h1>Push Your Limits</h1>
+</div>
+
+<section>
+
+  <h2>🏂 Popular Extreme Sports</h2>
+
+  <div class="card">
+    <h3>Snowboarding</h3>
+    Ride down mountains performing tricks and jumps.
+  </div>
+
+  <div class="card">
+    <h3>Skateboarding</h3>
+    Street skills, ramps, flips and creative tricks.
+  </div>
+
+  <div class="card">
+    <h3>Rock Climbing</h3>
+    Strength, balance and mental focus to reach the top.
+  </div>
+
+  <div class="card">
+    <h3>BMX</h3>
+    High-speed tricks on dirt tracks and skateparks.
+  </div>
+
+  <h2>🎥 Watch the Action</h2>
+
+  <div class="card">
+    <iframe height="315"
+      src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+      frameborder="0"
+      allowfullscreen>
+    </iframe>
+  </div>
+
+  <h2>🧠 Quick Quiz</h2>
+
+  <div class="card">
+    <p>Which sport uses a board on snow?</p>
+    <button onclick="checkAnswer('A')">A) BMX</button>
+    <button onclick="checkAnswer('B')">B) Snowboarding</button>
+    <p id="result"></p>
+  </div>
+
+</section>
+
+<footer>
+  Extreme Sports World 2026 🔥
+</footer>
+
+<script>
+function checkAnswer(answer) {
+  const result = document.getElementById("result");
+  if (answer === "B") {
+    result.innerHTML = "🔥 Correct! Snowboarding uses a board on snow.";
+  } else {
+    result.innerHTML = "❌ Try again!";
+  }
+}
+</script>
+
+</body>
+</html>
